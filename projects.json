@@ -1,0 +1,57 @@
+[
+  {
+    "title": "ICICI Bank — Intelligent Document Triage",
+    "category": "AI PRODUCT MANAGEMENT · WORKFLOW DESIGN",
+    "tag": "AI PRODUCT / BANKING",
+    "visual": "DOCUMENT<br><i>TRIAGE</i>",
+    "description": "Case-aware, exception-first document triage concept for loan and KYC operations, with human review, auditability and AI safety controls.",
+    "link": "assets/ICICI_Intelligent_Document_Triage.pptx",
+    "linkLabel": "View project presentation ↗",
+    "disclosure": "Independent concept; not an official ICICI Bank product or deployed system.",
+    "style": "v1"
+  },
+  {
+    "title": "Zomato — Voice of Customer",
+    "category": "PRODUCT ANALYTICS · CUSTOMER INSIGHTS",
+    "tag": "VOICE OF CUSTOMER",
+    "visual": "LISTEN.<br><i>UNDERSTAND.</i>",
+    "description": "Customer feedback intelligence concept that organises pain points into an explainable investigation queue and product decision framework.",
+    "link": "assets/Zomato_Voice_of_Customer.pdf",
+    "linkLabel": "View case study ↗",
+    "disclosure": "Independent case study using synthetic demonstration records; not official Zomato data.",
+    "style": "v2"
+  },
+  {
+    "title": "Myntra — Funnel & Revenue Drop-off Audit",
+    "category": "GROWTH PRODUCT · E-COMMERCE ANALYTICS",
+    "tag": "GROWTH / FUNNEL AUDIT",
+    "visual": "THE<br><i>JOURNEY.</i>",
+    "description": "Dataset-based funnel analysis examining conversion stages, device differences and potential discovery or checkout friction.",
+    "link": "assets/Myntra_Funnel_Audit.pdf",
+    "linkLabel": "View case study ↗",
+    "disclosure": "Dataset-based illustrative analysis; revenue proxies are not official Myntra metrics.",
+    "style": "v3"
+  },
+  {
+    "title": "Group Expense Splitter",
+    "category": "PRODUCT STRATEGY · MVP",
+    "tag": "CONSUMER PRODUCT / MVP",
+    "visual": "SHARED<br><i>EXPENSES.</i>",
+    "description": "Browser-based MVP for groups, participants, expense entry, balances and suggested settlements.",
+    "link": "assets/Group_Expense_Splitter_Case_Study.pptx",
+    "linkLabel": "View project presentation ↗",
+    "disclosure": "Personal MVP; no accounts, payments or production backend.",
+    "style": "v4"
+  },
+  {
+    "title": "Croma — Competitive Pricing & Availability Intelligence",
+    "category": "PRODUCT STRATEGY · RETAIL ANALYTICS",
+    "tag": "RETAIL / PRODUCT INTELLIGENCE",
+    "visual": "PRICE.<br><i>AVAILABILITY.</i>",
+    "description": "Retail intelligence case study exploring competitive pricing, product availability and structured decision support.",
+    "link": "assets/Croma_Intelligence_Case_Study.pdf",
+    "linkLabel": "View case study ↗",
+    "disclosure": "Independent case study; not an official Croma system.",
+    "style": "v5"
+  }
+]

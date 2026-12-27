@@ -1,0 +1,105 @@
+media:
+  input: assets/profile-photo
+  output: /assets/profile-photo
+
+content:
+  - name: site_settings
+    label: Portfolio profile & settings
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: name
+        label: Full name
+        type: string
+        required: true
+      - name: headline
+        label: Professional headline
+        type: string
+      - name: phone
+        label: Phone number
+        type: string
+      - name: email
+        label: Email address
+        type: string
+      - name: linkedin
+        label: LinkedIn URL
+        type: string
+      - name: github
+        label: GitHub URL
+        type: string
+      - name: photo
+        label: Profile photograph
+        type: image
+        options:
+          path: assets/profile-photo
+      - name: resume
+        label: Resume file path
+        type: string
+      - name: heroEyebrow
+        label: Hero eyebrow
+        type: string
+      - name: heroTitle
+        label: Hero title (HTML emphasis supported)
+        type: text
+      - name: intro
+        label: Introduction
+        type: text
+      - name: manifesto
+        label: Portfolio point of view
+        type: text
+      - name: aboutTitle
+        label: About heading (HTML line breaks supported)
+        type: text
+      - name: aboutParagraphs
+        label: About paragraphs
+        type: text
+        list: true
+      - name: skills
+        label: Skills groups
+        type: object
+        list:
+          collapsible: true
+        fields:
+          - name: title
+            type: string
+            required: true
+          - name: items
+            type: text
+      - name: certifications
+        label: Certifications
+        type: string
+        list: true
+      - name: leadership
+        label: Leadership and activities
+        type: text
+
+  - name: projects
+    label: Product projects
+    type: file
+    path: content/projects.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        type: string
+        required: true
+      - name: category
+        type: string
+      - name: tag
+        type: string
+      - name: visual
+        type: text
+      - name: description
+        type: text
+      - name: link
+        label: Project file path
+        type: string
+      - name: linkLabel
+        type: string
+      - name: disclosure
+        type: text
+      - name: style
+        type: select
+        options:
+          values: [v1, v2, v3, v4, v5]

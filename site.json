@@ -1,0 +1,44 @@
+{
+  "name": "Akshima Chandel",
+  "headline": "Aspiring Associate Product Manager | Product Strategy | Product Analytics",
+  "phone": "+91 9317422185",
+  "email": "akshimachandel.ac@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/akshima-chandel-836093290/",
+  "github": "https://github.com/Akshima-chandel",
+  "photo": "assets/profile-photo/profile.jpg",
+  "resume": "assets/resume.pdf",
+  "heroEyebrow": "PRODUCT THINKING · CUSTOMER INSIGHTS · ANALYTICS",
+  "heroTitle": "Building clarity from <em>customer problems.</em>",
+  "intro": "I’m Akshima Chandel, an aspiring Associate Product Manager studying Computer Science and Engineering with a specialisation in AI & ML. I explore customer needs, product workflows and data-informed decisions through independent product projects.",
+  "manifesto": "Good product decisions start with <em>the right problem</em>, credible evidence and a thoughtful next step.",
+  "aboutTitle": "Analytical by training.<br><em>Curious about people.</em>",
+  "aboutParagraphs": [
+    "I’m pursuing a B.E. in Computer Science and Engineering, specialising in Artificial Intelligence and Machine Learning, at Chandigarh University. My work brings together product strategy, customer understanding, workflow design and analytics.",
+    "Across independent projects in banking, e-commerce, retail and consumer products, I have practised framing problems, identifying user pain points, defining product requirements, prioritising opportunities and communicating recommendations. I am seeking early-career Associate Product Manager opportunities where I can learn, contribute and grow."
+  ],
+  "skills": [
+    {
+      "title": "Product Management",
+      "items": "Problem framing · Product discovery · User flows · Feature scoping · Prioritisation · PRD fundamentals · MVP definition · Product metrics · Experiment design"
+    },
+    {
+      "title": "Product & Business Analytics",
+      "items": "Customer insights · Funnel analysis · KPI analysis · Excel · SQL · MySQL · Python · Pandas · Data cleaning"
+    },
+    {
+      "title": "Tools & Technical",
+      "items": "Jira · Git · GitHub · HTML · CSS · JavaScript fundamentals · AI/ML · NLP"
+    }
+  ],
+  "certifications": [
+    "Generative AI: Prompt Engineering Basics — IBM",
+    "Introduction to Machine Learning — Duke University",
+    "SQL — University of Colorado Boulder",
+    "Design Thinking and Creativity for Innovation",
+    "Strategic Planning Foundations",
+    "Consulting Foundations",
+    "Predictive Analytics using IBM SPSS Modeler — IBM Developer Skills Network"
+  ],
+  "leadership": "Participated in club activities and debates, developing public speaking, structured communication, teamwork and confidence in presenting ideas.",
+  "education": "B.E. Computer Science and Engineering — Artificial Intelligence & Machine Learning | Chandigarh University, Gharuan | Aug 2023 – Jun 2027"
+}
