@@ -1,0 +1,1 @@
+Upload your chosen profile photograph in this folder and name it profile.jpg. The website will display assets/profile-photo/profile.jpg automatically. Your actual photo has not been provided yet.
